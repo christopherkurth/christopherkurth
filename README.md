@@ -1,7 +1,5 @@
-## Hej, I'm Chris 🖖
-
-**Digital Engineer**  
-WordPress · Technical & International SEO · Web Performance · Digital Sovereignty
+## Hej, I'm Chris 🖖 · Digital Engineer
+*WordPress · Technical & International SEO · Web Performance · Digital Sovereignty*
 
 I build websites that stay fast, lean on data and easy to maintain – and I care about an open, independent web.
 Working with WordPress since 2014. Freelancing from near Jena, Germany – open for projects.
@@ -16,9 +14,13 @@ Co-organizing the WordPress meetups in [Jena](https://wpjena.de/?utm_source=gith
 - **Information Architecture** – content structures and navigation that make sense to people
 - **Privacy & Digital Sovereignty** – consent management, self-hosted analytics, fewer dependencies
 
+---
+
 ### Stack
 
 `WordPress` · `E-Commerce` · `Block Editor` · `Bricks Builder` · `ACF` · `Multisite` · `WP-CLI` · `PHP` · `HTML/CSS` · `Git` · `Matomo`
+
+---
 
 ### Find me
 
