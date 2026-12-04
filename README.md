@@ -1,30 +1,32 @@
-Hej, my name is Chris 🖖
-========================
-Online & Web Engineer
----------------------
+# Hej, I'm Chris 🖖
 
-a solution finder, WordPress enthusiast, web geek, and ∞ inquisitive.
+**Digital Engineer**  
+WordPress · Technical & International SEO · Web Performance · Digital Sovereignty
 
-* 🌍  I'm based in Jena, Germany
-* 🖥️  [hejchris.de](http://hejchris.de)
-* 🚀  I'm currently working on [devowl.io GmbH](https://devowl.io) fully remote
+I build websites that stay fast, lean on data and easy to maintain – and I care about an open, independent web.
+Working with WordPress since 2014. Freelancing from near Jena, Germany – open for projects.
+Co-organizing the WordPress meetups in [Jena](https://wpjena.de/?utm_source=github&utm_medium=profile&utm_campaign=readme) and [Erfurt](https://wperfurt.de/?utm_source=github&utm_medium=profile&utm_campaign=readme).
 
-<a href="https://dewp.space/@christopher" target="_blank" rel="noreferrer"><img alt="Mastodon Follow" src="https://img.shields.io/mastodon/follow/000000007?domain=https%3A%2F%2Fdewp.space&style=for-the-badge&label=Mastodon&labelColor=1f1f1f&color=f1ea82">
-</a><a href="https://www.github.com/christopherkurth" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/christopherkurth?logo=github&style=for-the-badge&color=f1ea82&labelColor=1f1f1f" /></a><a href="https://www.twitch.tv/hejchris_de" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitch/status/hejchris_de?logo=twitchsx&style=for-the-badge&color=f1ea82&labelColor=1f1f1f&label=TWITCH+STATUS" /></a>
+## What I work on
 
-## Skills
+- **WordPress & E-Commerce** – sites and shops that stay maintainable, built with the Block Editor or Bricks Builder
+- **Technical SEO** – crawlability, site structure, structured data and the details that make search work
+- **Multilingual websites** – clean language structures, hreflang and URL concepts, content workflows across languages. I enjoy these projects and would love to do more of them.
+- **Web Performance** – fast, lean sites without unnecessary scripts
+- **Information Architecture** – content structures and navigation that make sense to people
+- **Privacy & Digital Sovereignty** – consent management, self-hosted analytics, fewer dependencies
 
-<p align="left"> 
-<a href="https://profiles.wordpress.org/christopherkx/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" width="36" height="36" alt="WordPress" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a>
-<a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" width="36" height="36" alt="Raspberry Pi" /></a>
-<a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino" /></a>
-<a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" /></a> 
-</p>
+## Stack
+
+`WordPress` · `E-Commerce` · `Block Editor` · `Bricks Builder` · `ACF` · `Multisite` · `WP-CLI` · `PHP` · `HTML/CSS` · `Git` · `Matomo`
+
+## Find me
+
+- 🌐 [christopherkurth.com](https://christopherkurth.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
+- 🐘 [Mastodon](https://dewp.space/@christopher)
+- 🔵 [WordPress.org](https://profiles.wordpress.org/christopherkx/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/christopherkurth/)
+
+---
+
+🖖 Hej Chris · [hejchris.de](https://hejchris.de)
